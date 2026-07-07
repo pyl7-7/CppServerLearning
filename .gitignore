@@ -1,0 +1,22 @@
+# build
+build/
+cmake-build-*/
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# vscode
+.vscode/
+
+# macOS
+.DS_Store
+
+# executable
+*.out
+*.exe
+
+# compile_commands
+compile_commands.json
