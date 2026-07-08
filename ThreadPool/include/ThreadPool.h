@@ -1,3 +1,4 @@
+#include <iostream>
 #include <queue>
 #include <thread>
 #include <vector>
@@ -17,4 +18,4 @@ private:
     std::mutex mutex_;
     std::condition_variable condition_;
     bool stop_ = false;
-}
+};
